@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Audio working files
+*.wav.bak
+*.tmp.wav
+
+# Recordings
+*.mp4
+*.avi
+*.mov
+
+# FFmpeg distribution
+ffmpeg-*/
+
+# Jupyter
+.ipynb_checkpoints/
